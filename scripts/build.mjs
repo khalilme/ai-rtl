@@ -41,7 +41,7 @@ return module.exports; } });
 `)
 
 // VS Code-family extension and Claude Code skill share the patcher
-for (const dir of ['packages/vscode/src', 'packages/claude-code/plugins/arabic-rtl/skills/arabic-rtl-fix/scripts']) {
+for (const dir of ['packages/vscode/src']) {
   copy('core/patcher.mjs', `${dir}/patcher.mjs`)
   write(`${dir}/arabic-rtl.css`, css)
 }
@@ -84,5 +84,16 @@ for (const [t, manifest] of Object.entries(targets)) {
   for (const s of [16, 48, 128]) if (fs.existsSync(P(`assets/icon-${s}.png`))) copy(`assets/icon-${s}.png`, `${d}/icons/${s}.png`)
 }
 if (fs.existsSync(P('assets/icon-128.png'))) copy('assets/icon-128.png', 'packages/vscode/icon.png')
-console.log('built')
 copy('assets/icon-512.png', 'packages/claude-code/plugins/arabic-rtl/.claude-plugin/icon.png')
+
+// Agent Skill (agentskills.io format): one copy at skills/arabic-rtl for every agent,
+// and the same copy inside the Claude Code plugin
+fs.rmSync(P('packages/claude-code/plugins/arabic-rtl/skills/arabic-rtl-fix'), { recursive: true, force: true })
+for (const d of ['skills/arabic-rtl', 'packages/claude-code/plugins/arabic-rtl/skills/arabic-rtl']) {
+  copy('core/skill/SKILL.md', `${d}/SKILL.md`)
+  copy('core/patcher.mjs', `${d}/scripts/patcher.mjs`)
+  write(`${d}/scripts/arabic-rtl.css`, css)
+  copy('packages/electron-injector/dist/bin/cli.mjs', `${d}/scripts/inject.mjs`)
+  copy('LICENSE', `${d}/LICENSE`)
+}
+console.log('built')

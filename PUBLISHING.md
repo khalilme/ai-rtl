@@ -68,3 +68,10 @@
 
 ## 9) Cherry Studio
 ما في متجر رسمي للثيمات يقبل رفع. الأفضل: الملف في مستودع `khalilme/ai-rtl` مع رابط مباشر للـ CSS، ونشره في مجتمع Cherry Studio (GitHub Discussions لمشروع CherryHQ/cherry-studio).
+
+## 10) السكيل لكل المحررات (Agent Skills)
+السكيل في `skills/arabic-rtl` على مستودع `khalilme/ai-rtl`، وهي بصيغة Agent Skills المفتوحة اللي بيقرأها Claude Code وCursor وWindsurf وCline وRoo Code وKilo Code وContinue وGitHub Copilot وCodex وGemini CLI وAntigravity وTrae وKiro وQwen Code وOpenCode وDeepSeek Harness وغيرهم.
+- **ما بتحتاج متجر ولا حساب:** لأنها على GitHub العام، أي حدا بيركّبها هلأ بأمر `npx skills add khalilme/ai-rtl --skill arabic-rtl`، أو بنسخ المجلد لمجلد السكيلز في محرره (الجدول في README).
+- **Claude Code:** نفس السكيل داخل البلجن (القسم 3)، فبتنضاف لما تقدّم البلجن على دليل Anthropic.
+- **مواقع أدلة السكيلز:** موقع skills.sh بيعرض السكيلز اللي الناس بتركّبها بأداة `skills`، وما لقيت عنده طريقة تسجيل يدوية. وفي قوائم awesome على GitHub لسكيلز الذكاء الاصطناعي بتقبل إضافة بـ Pull Request.
+- **Cherry Studio:** قسم السكيلز فيه بيبحث في سوق السكيلز وبيركّب من مستودعات GitHub، فما في رفع منفصل إله.

@@ -7,7 +7,9 @@
 /plugin marketplace add khalilme/ai-rtl
 /plugin install arabic-rtl@arabic-rtl
 ```
-Then ask Claude: "صلّح اتجاه العربي في لوحة Claude Code" or run `/arabic-rtl:arabic-rtl-fix`.
+Then ask Claude: "صلّح اتجاه العربي في لوحة Claude Code" or run `/arabic-rtl:arabic-rtl`.
+
+The same skill is in `skills/arabic-rtl` at the root of the repository for every other agent.
 
 ## What it does
 Runs a bundled Node script that appends a marked CSS block (with a backup) to the chat panels' CSS. `remove` takes it back out. Nothing is sent anywhere; no network access.

@@ -154,4 +154,25 @@ for (const t of ['chrome', 'firefox']) {
   assert.ok(m.host_permissions.includes('https://chat.deepseek.com/*'))
 }
 ok('browser extension: Chrome and Firefox manifests point at files that exist')
+// 8) Agent Skill: valid agentskills.io frontmatter, same copy everywhere, scripts run
+{
+  const dirs = ['skills/arabic-rtl', 'packages/claude-code/plugins/arabic-rtl/skills/arabic-rtl']
+  const md = fs.readFileSync(P(dirs[0], 'SKILL.md'), 'utf8')
+  const fm = md.match(/^---\n([\s\S]*?)\n---\n/)[1]
+  const name = fm.match(/^name: (.+)$/m)[1], desc = fm.match(/^description: (.+)$/m)[1]
+  assert.equal(name, 'arabic-rtl'); assert.match(name, /^[a-z0-9]+(-[a-z0-9]+)*$/); assert.ok(name.length <= 64)
+  assert.ok(desc.length > 0 && desc.length <= 1024, 'description within 1024 chars: ' + desc.length)
+  for (const d of dirs) {
+    assert.equal(path.basename(d), name, 'folder matches name')
+    for (const f of ['SKILL.md', 'scripts/patcher.mjs', 'scripts/arabic-rtl.css', 'scripts/inject.mjs', 'LICENSE'])
+      assert.equal(fs.readFileSync(P(d, f), 'utf8'), fs.readFileSync(P(dirs[0], f), 'utf8'), d + '/' + f)
+    assert.equal(fs.readFileSync(P(d, 'scripts/arabic-rtl.css'), 'utf8'), css)
+  }
+  for (const m of md.matchAll(/`(scripts\/[^`\s]+)`/g)) assert.ok(fs.existsSync(P(dirs[0], m[1])), m[1] + ' exists')
+  const home = fs.mkdtempSync(path.join(os.tmpdir(), 'skill-home-'))
+  const run = (args) => new Promise(r => { const c = spawn(process.execPath, args, { cwd: P(dirs[0]), env: { ...process.env, HOME: home, USERPROFILE: home } }); let o = ''; c.stdout.on('data', d => o += d); c.stderr.on('data', d => o += d); c.on('close', code => r({ code, o })) })
+  const st = await run(['scripts/patcher.mjs', 'status']); assert.equal(st.code, 0, st.o)
+  const pr = await run(['scripts/inject.mjs', 'presets']); assert.equal(pr.code, 0, pr.o); assert.match(pr.o, /lmstudio/)
+  ok('Agent Skill: valid name and description, identical in skills/ and the Claude Code plugin, scripts run from the skill folder')
+}
 console.log(`\n${n} checks passed`)
