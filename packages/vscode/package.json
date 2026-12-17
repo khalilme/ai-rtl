@@ -1,0 +1,42 @@
+{
+  "name": "arabic-rtl-ai-chat",
+  "displayName": "Arabic RTL for AI Chat",
+  "description": "Fixes Arabic (and Persian, Hebrew, Urdu) text direction in AI chat panels: Claude Code, Copilot Chat, Cline, Roo Code, Kilo Code, Continue, Codex, Gemini, plus Cursor, Windsurf, Trae, Kiro and Antigravity. Each paragraph takes its own direction; code stays left-to-right.",
+  "version": "1.0.0",
+  "publisher": "ai-editors-rtl",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["AI", "Chat", "Other"],
+  "keywords": ["rtl", "arabic", "bidi", "claude code", "copilot", "cline", "cursor", "windsurf", "عربي"],
+  "extensionKind": ["ui"],
+  "main": "./src/extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "arabicRtl.apply", "title": "Arabic RTL Fix: Apply" },
+      { "command": "arabicRtl.remove", "title": "Arabic RTL Fix: Remove" },
+      { "command": "arabicRtl.status", "title": "Arabic RTL Fix: Status" }
+    ],
+    "configuration": {
+      "title": "Arabic RTL Fix",
+      "properties": {
+        "arabicRtl.patchWorkbench": {
+          "type": "boolean",
+          "default": true,
+          "description": "Also fix the editor's own chat panel (Copilot Chat, Cursor, Windsurf, Trae, Kiro, Antigravity). This edits the editor's workbench CSS."
+        },
+        "arabicRtl.reapplyAfterUpdates": {
+          "type": "boolean",
+          "default": true,
+          "description": "Re-apply the fix automatically after the editor or an AI extension updates."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:uninstall": "node ./src/uninstall.js"
+  },
+  "repository": { "type": "git", "url": "https://github.com/khalilme/ai-rtl" },
+  "bugs": { "url": "https://github.com/khalilme/ai-rtl/issues" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "arabic-rtl-inject",
+  "version": "1.0.0",
+  "description": "Start an Electron AI app (LM Studio, AnythingLLM, Chatbox, Msty, MiniMax, Claude desktop, DeepSeek Harness...) with an Arabic RTL fix injected over the DevTools protocol. No dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "arabic-rtl-inject": "bin/cli.mjs" },
+  "files": ["bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.4" },
+  "keywords": ["rtl", "arabic", "bidi", "electron", "lm-studio", "anythingllm", "chatbox", "cdp"],
+  "repository": { "type": "git", "url": "git+https://github.com/khalilme/ai-rtl.git", "directory": "packages/electron-injector" }
+}

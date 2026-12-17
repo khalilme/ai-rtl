@@ -1,0 +1,8 @@
+{
+  "id": "deepseek-harness-arabic-rtl",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Arabic RTL fix for DeepSeek Harness chat (per-paragraph direction).",
+  "engines": { "dsh": ">=0.1.0-rc.6" },
+  "contributes": { "tools": [], "skills": [] }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "arabic-rtl",
+  "owner": { "name": "khalilme" },
+  "metadata": { "description": "Arabic RTL fixes for AI coding tools", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "arabic-rtl",
+      "source": "./plugins/arabic-rtl",
+      "description": "Fixes Arabic text direction in the Claude Code VS Code panel and other AI chat panels, and explains the terminal options.",
+      "version": "1.0.0"
+    }
+  ]
+}

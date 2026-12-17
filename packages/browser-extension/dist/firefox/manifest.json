@@ -1,0 +1,95 @@
+{
+  "manifest_version": 3,
+  "name": "Arabic RTL for AI Chat",
+  "short_name": "Arabic RTL",
+  "version": "1.0.0",
+  "description": "Fixes Arabic, Persian and Hebrew text direction in AI chat sites. Each paragraph takes its own direction; code stays left-to-right.",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Arabic RTL: fix or unfix this site"
+  },
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://chat.deepseek.com/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*",
+    "https://aistudio.google.com/*",
+    "https://www.kimi.com/*",
+    "https://kimi.moonshot.cn/*",
+    "https://chat.qwen.ai/*",
+    "https://chat.mistral.ai/*",
+    "https://grok.com/*",
+    "https://www.meta.ai/*",
+    "https://copilot.microsoft.com/*",
+    "https://m365.cloud.microsoft/*",
+    "https://www.perplexity.ai/*",
+    "https://poe.com/*",
+    "https://huggingface.co/chat/*",
+    "https://chat.z.ai/*",
+    "https://www.doubao.com/*",
+    "https://agent.minimax.io/*",
+    "https://lobechat.com/*",
+    "https://web.chatboxai.app/*",
+    "https://www.typingmind.com/*"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.deepseek.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://aistudio.google.com/*",
+        "https://www.kimi.com/*",
+        "https://kimi.moonshot.cn/*",
+        "https://chat.qwen.ai/*",
+        "https://chat.mistral.ai/*",
+        "https://grok.com/*",
+        "https://www.meta.ai/*",
+        "https://copilot.microsoft.com/*",
+        "https://m365.cloud.microsoft/*",
+        "https://www.perplexity.ai/*",
+        "https://poe.com/*",
+        "https://huggingface.co/chat/*",
+        "https://chat.z.ai/*",
+        "https://www.doubao.com/*",
+        "https://agent.minimax.io/*",
+        "https://lobechat.com/*",
+        "https://web.chatboxai.app/*",
+        "https://www.typingmind.com/*"
+      ],
+      "css": [
+        "arabic-rtl.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "arabic-rtl-ai-chat@ai-editors-rtl",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

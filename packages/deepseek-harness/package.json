@@ -1,0 +1,24 @@
+{
+  "name": "deepseek-harness-arabic-rtl",
+  "version": "1.0.0",
+  "description": "Arabic RTL fix for DeepSeek Harness (Web and Desktop): each paragraph takes its own direction, code stays left-to-right, the layout is not flipped.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web" }
+  },
+  "files": ["index.js", "lib", "cordis.patch.yml", "dsh.plugin.json", "README.md", "LICENSE"],
+  "engines": { "node": "^22.19 || >=24", "dsh": ">=0.1.0-rc.6" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "rtl", "arabic", "bidi", "persian", "hebrew"],
+  "repository": { "type": "git", "url": "git+https://github.com/khalilme/deepseek-harness-arabic-rtl.git" },
+  "homepage": "https://github.com/khalilme/deepseek-harness-arabic-rtl",
+  "author": "khalilme"
+}

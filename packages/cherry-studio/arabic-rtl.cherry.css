@@ -1,0 +1,39 @@
+/*
+ * Arabic RTL Fix — core stylesheet (v1.0.0)
+ * كل فقرة تأخذ اتجاهها من أول حرف قوي فيها، والواجهة نفسها لا تنقلب.
+ * Each block finds its own direction from its first strong character;
+ * the app's layout is never flipped.
+ */
+
+/* 1) Content blocks: per-paragraph direction + alignment that follows it */
+p, li, h1, h2, h3, h4, h5, h6,
+blockquote, td, th, dt, dd, summary, figcaption, caption {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* 2) Prompt boxes: Arabic you type lines up on the right */
+textarea, [contenteditable="true"], [contenteditable=""] {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* 3) Code blocks, editors and math always stay left-to-right */
+pre, pre *,
+.monaco-editor, .monaco-editor *,
+.cm-editor, .cm-editor *,
+.katex, .katex-display, mjx-container {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+/* 4) Inline code, keys and links are isolated so they don't reorder the Arabic around them */
+:is(p, li, td, th, dt, dd, blockquote, h1, h2, h3, h4, h5, h6, summary) :is(code, kbd, samp, var, a) {
+  unicode-bidi: isolate;
+}
+
+/* 5) List numbers and bullets sit on the side the text starts on */
+li {
+  list-style-position: inside;
+}

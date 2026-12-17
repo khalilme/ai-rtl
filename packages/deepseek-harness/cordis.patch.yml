@@ -1,0 +1,5 @@
+# deepseek-harness-arabic-rtl bundle: mounts the (empty) host plugin so the web client half
+# lib/client.js is loaded by the Web / Desktop client module system.
+- insert:
+    - id: deepseek-harness-arabic-rtl
+      name: deepseek-harness-arabic-rtl

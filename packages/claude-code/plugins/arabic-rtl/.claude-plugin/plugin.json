@@ -1,0 +1,10 @@
+{
+  "name": "arabic-rtl",
+  "version": "1.0.0",
+  "description": "Fixes Arabic (RTL) text direction in the Claude Code panel in VS Code, Cursor and Windsurf, and in other AI chat extensions, without flipping the editor layout.",
+  "author": { "name": "khalilme" },
+  "homepage": "https://github.com/khalilme/ai-rtl",
+  "repository": "https://github.com/khalilme/ai-rtl",
+  "license": "MIT",
+  "keywords": ["rtl", "arabic", "bidi", "vscode", "accessibility"]
+}
