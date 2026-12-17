@@ -29,7 +29,7 @@
 /plugin marketplace add khalilme/ai-rtl
 /plugin install arabic-rtl@arabic-rtl
 ```
-(ملف `marketplace.json` موجود في packages/claude-code؛ إذا رفعت المستودع كامل، انقل مجلد `.claude-plugin` للجذر وعدّل `source` إلى `./packages/claude-code/plugins/arabic-rtl`.)
+(ملف `.claude-plugin/marketplace.json` موجود في جذر المستودع، ومصدر البلجن فيه `./packages/claude-code/plugins/arabic-rtl`.)
 
 **ب. دليل Anthropic الرسمي:** يحتاج اشتراك مدفوع (Pro, Max, Ultra, Team أو Enterprise)، ومستودع GitHub مربوط بحسابك على claude.ai.
 1. نفّذ `claude plugin validate ./packages/claude-code/plugins/arabic-rtl` (نجح عندي).

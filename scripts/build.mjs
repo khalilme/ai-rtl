@@ -96,4 +96,9 @@ for (const d of ['skills/arabic-rtl', 'packages/claude-code/plugins/arabic-rtl/s
   copy('packages/electron-injector/dist/bin/cli.mjs', `${d}/scripts/inject.mjs`)
   copy('LICENSE', `${d}/LICENSE`)
 }
+// Claude Code marketplace at the repository root, so `/plugin marketplace add khalilme/ai-rtl` works
+const mk = JSON.parse(fs.readFileSync(P('packages/claude-code/.claude-plugin/marketplace.json'), 'utf8'))
+mk.plugins = mk.plugins.map(p => ({ ...p, source: './packages/claude-code/plugins/arabic-rtl',
+  description: 'Fixes Arabic text direction in AI editors: writes Arabic that displays correctly and applies the fix in the Claude Code panel and other AI chat panels.' }))
+write('.claude-plugin/marketplace.json', JSON.stringify(mk, null, 2) + '\n')
 console.log('built')
