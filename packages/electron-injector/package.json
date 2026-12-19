@@ -8,5 +8,5 @@
   "files": ["bin", "README.md", "LICENSE"],
   "engines": { "node": ">=22.4" },
   "keywords": ["rtl", "arabic", "bidi", "electron", "lm-studio", "anythingllm", "chatbox", "cdp"],
-  "repository": { "type": "git", "url": "git+https://github.com/khalilme/ai-rtl.git", "directory": "packages/electron-injector" }
+  "repository": { "type": "git", "url": "git+https://github.com/DevePlus/ai-rtl.git", "directory": "packages/electron-injector" }
 }

@@ -6,7 +6,7 @@
 1. شغّل التطبيق مرة وحدة عشان يجهز ملفه، وبعدين اقفله كلياً من أيقونة شريط المهام (Quit DeepSeek Harness).
 2. افتح PowerShell واكتب:
    ```powershell
-   dsh plugin --profile desktop add github:khalilme/deepseek-harness-arabic-rtl
+   dsh plugin --profile desktop add github:DevePlus/deepseek-harness-arabic-rtl
    ```
    (أمر `dsh` بيجي مع التطبيق؛ إذا مش موجود فعّله من قائمة التطبيق: Manage dsh Command.)
 3. افتح التطبيق من جديد.
@@ -15,7 +15,7 @@
 
 ## Web
 ```sh
-npx -y @deepseek-ai/dsh plugin --profile web add github:khalilme/deepseek-harness-arabic-rtl
+npx -y @deepseek-ai/dsh plugin --profile web add github:DevePlus/deepseek-harness-arabic-rtl
 ```
 
 ## Remove

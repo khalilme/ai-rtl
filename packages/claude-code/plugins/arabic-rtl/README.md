@@ -4,7 +4,7 @@
 
 ## Install
 ```
-/plugin marketplace add khalilme/ai-rtl
+/plugin marketplace add DevePlus/ai-rtl
 /plugin install arabic-rtl@arabic-rtl
 ```
 Then ask Claude: "صلّح اتجاه العربي في لوحة Claude Code" or run `/arabic-rtl:arabic-rtl`.

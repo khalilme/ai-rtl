@@ -18,7 +18,7 @@
   "files": ["index.js", "lib", "cordis.patch.yml", "dsh.plugin.json", "README.md", "LICENSE"],
   "engines": { "node": "^22.19 || >=24", "dsh": ">=0.1.0-rc.6" },
   "keywords": ["dsh-plugin", "deepseek-harness", "rtl", "arabic", "bidi", "persian", "hebrew"],
-  "repository": { "type": "git", "url": "git+https://github.com/khalilme/deepseek-harness-arabic-rtl.git" },
-  "homepage": "https://github.com/khalilme/deepseek-harness-arabic-rtl",
-  "author": "khalilme"
+  "repository": { "type": "git", "url": "git+https://github.com/DevePlus/deepseek-harness-arabic-rtl.git" },
+  "homepage": "https://github.com/DevePlus/deepseek-harness-arabic-rtl",
+  "author": "DevePlus"
 }

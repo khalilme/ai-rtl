@@ -3,7 +3,7 @@ name: arabic-rtl
 description: Fix Arabic, Persian, Hebrew or Urdu text that shows in the wrong order or alignment in AI editors and AI chat apps (Claude Code, Cursor, Windsurf, VS Code with Cline, Roo Code, Kilo Code, Continue, Copilot Chat or Codex, Trae, Kiro, Antigravity, DeepSeek Harness, Cherry Studio, and other desktop AI apps), and write Arabic answers that read correctly even before the fix. Use when the user writes in Arabic or another right-to-left language, says Arabic replies look scrambled, reversed, left-aligned or broken by English words, asks for RTL support (اتجاه النص، النص العربي مقلوب، RTL), or asks to undo the fix.
 license: MIT
 metadata:
-  homepage: https://github.com/khalilme/ai-rtl
+  homepage: https://github.com/DevePlus/ai-rtl
   version: 1.0.0
 ---
 
@@ -59,7 +59,7 @@ Editor and extension updates replace these files, so run `apply` again after an 
 
 DeepSeek Harness loads a real plugin for this. The user quits the app fully (from the tray or menu bar icon), then runs:
 ```bash
-dsh plugin --profile desktop add github:khalilme/deepseek-harness-arabic-rtl
+dsh plugin --profile desktop add github:DevePlus/deepseek-harness-arabic-rtl
 ```
 `dsh` is DeepSeek Harness's own command. If it is missing, the app's menu has "Manage dsh Command". The app's Plugin Manager page can also add it from GitHub. Then the user opens the app again.
 
@@ -78,7 +78,7 @@ The fix lasts while the app runs from this command. Close the app first, because
 
 ### AI chat sites in a browser
 
-The browser extension "Arabic RTL for AI Chat" covers ChatGPT, Claude, DeepSeek, Gemini, Copilot, Perplexity, Mistral, Grok and more. Until it is in the user's browser store, point them to https://github.com/khalilme/ai-rtl.
+The browser extension "Arabic RTL for AI Chat" covers ChatGPT, Claude, DeepSeek, Gemini, Copilot, Perplexity, Mistral, Grok and more. Until it is in the user's browser store, point them to https://github.com/DevePlus/ai-rtl.
 
 ### Agents in a terminal
 

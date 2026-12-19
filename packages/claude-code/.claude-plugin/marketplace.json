@@ -1,6 +1,6 @@
 {
   "name": "arabic-rtl",
-  "owner": { "name": "khalilme" },
+  "owner": { "name": "DevePlus" },
   "metadata": { "description": "Arabic RTL fixes for AI coding tools", "version": "1.0.0" },
   "plugins": [
     {

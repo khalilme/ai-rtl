@@ -20,14 +20,14 @@
 
 تركيب بأمر واحد لأكثر من 50 محرر:
 ```sh
-npx skills add khalilme/ai-rtl --skill arabic-rtl
+npx skills add DevePlus/ai-rtl --skill arabic-rtl
 ```
 
 أو انسخ مجلد `skills/arabic-rtl` لمجلد السكيلز في المحرر:
 
 | المحرر | مجلد السكيلز (للمستخدم) |
 |---|---|
-| Claude Code | `~/.claude/skills/` أو البلجن: `/plugin marketplace add khalilme/ai-rtl` |
+| Claude Code | `~/.claude/skills/` أو البلجن: `/plugin marketplace add DevePlus/ai-rtl` |
 | Cursor | `~/.cursor/skills/` |
 | Windsurf | `~/.codeium/windsurf/skills/` |
 | Cline | `~/.agents/skills/` |
@@ -54,4 +54,4 @@ node tests/browser.mjs          # فحص في Chromium حقيقي (يحتاج Pl
 python3 scripts/make-icons.py; python3 scripts/make-screenshot.py
 ```
 
-حساب GitHub في الملفات هو `khalilme`، واسم الناشر هو `ai-editors-rtl`.
+مؤسسة GitHub في الملفات هي `DevePlus`، واسم الناشر هو `ai-editors-rtl`.

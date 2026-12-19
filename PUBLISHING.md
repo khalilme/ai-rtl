@@ -1,10 +1,10 @@
 # خطوات التسجيل والرفع لكل منصة
 
-الأسماء مركّبة في الملفات: حساب GitHub هو `khalilme`، واسم الناشر هو `ai-editors-rtl`. فتح الحسابات والموافقة على الشروط شغلك أنت؛ أنا بجهز الملفات وبساعدك خطوة بخطوة.
+الأسماء مركّبة في الملفات: مؤسسة GitHub هي `DevePlus`، واسم الناشر هو `ai-editors-rtl`. فتح الحسابات والموافقة على الشروط شغلك أنت؛ أنا بجهز الملفات وبساعدك خطوة بخطوة.
 
 المستودعات المقترحة على GitHub (عامة):
-- `khalilme/ai-rtl`: كل المجلد هذا (rtl-plugins).
-- `khalilme/deepseek-harness-arabic-rtl`: محتوى packages/deepseek-harness فقط، لأن DeepSeek Harness يركّب الإضافة من جذر المستودع.
+- `DevePlus/ai-rtl`: كل المجلد هذا (rtl-plugins).
+- `DevePlus/deepseek-harness-arabic-rtl`: محتوى packages/deepseek-harness فقط، لأن DeepSeek Harness يركّب الإضافة من جذر المستودع.
 
 ---
 
@@ -24,9 +24,9 @@
 - نفس ملف `.vsix` يشتغل على المنصتين.
 
 ## 3) Claude Code
-**أ. Marketplace خاص فيك (فوري، بدون مراجعة):** ارفع مستودع `khalilme/ai-rtl` عام. المستخدم يكتب:
+**أ. Marketplace خاص فيك (فوري، بدون مراجعة):** ارفع مستودع `DevePlus/ai-rtl` عام. المستخدم يكتب:
 ```
-/plugin marketplace add khalilme/ai-rtl
+/plugin marketplace add DevePlus/ai-rtl
 /plugin install arabic-rtl@arabic-rtl
 ```
 (ملف `.claude-plugin/marketplace.json` موجود في جذر المستودع، ومصدر البلجن فيه `./packages/claude-code/plugins/arabic-rtl`.)
@@ -34,19 +34,19 @@
 **ب. دليل Anthropic الرسمي:** يحتاج اشتراك مدفوع (Pro, Max, Ultra, Team أو Enterprise)، ومستودع GitHub مربوط بحسابك على claude.ai.
 1. نفّذ `claude plugin validate ./packages/claude-code/plugins/arabic-rtl` (نجح عندي).
 2. افتح claude.ai/directory/manage ← Submit new ← Plugin bundle.
-3. Repository: `khalilme/ai-rtl`، Plugin path: `packages/claude-code/plugins/arabic-rtl` ← Validate.
+3. Repository: `DevePlus/ai-rtl`، Plugin path: `packages/claude-code/plugins/arabic-rtl` ← Validate.
 4. جاوب أسئلة البيانات: الإضافة ما تقرأ ولا تخزن بيانات شخصية ولا ترسل شي لأي خدمة.
 5. Compliance: تأكد من الإيميل وحدد الإقرارات الأربعة (هذه موافقة على شروط Anthropic، يعني قرارك).
 6. Submit for review. بعد النجاح اضغط Publish.
 
 ## 4) DeepSeek Harness (Desktop على ويندوز)
 ما في متجر رسمي يقبل رفع؛ الطريقة المعتمدة هي مستودع GitHub، والمستخدم يركّبه بأمر واحد. كلمة `dsh` في الأوامر تحت هي اسم أمر DeepSeek Harness نفسه، فما بنقدر نغيرها.
-1. ارفع محتوى `packages/deepseek-harness` كمستودع `khalilme/deepseek-harness-arabic-rtl` (الملف `lib/client.js` جاهز ومبني، فما يحتاج خطوة build).
+1. ارفع محتوى `packages/deepseek-harness` كمستودع `DevePlus/deepseek-harness-arabic-rtl` (الملف `lib/client.js` جاهز ومبني، فما يحتاج خطوة build).
 2. أضف للمستودع الـ topic: `dsh-plugin`. هذا الاسم اللي بيدوّر عليه مشروع DeepSeek Harness نفسه، فلازم يضل هيك.
 3. اختياري: `npm publish` من نفس المجلد (حساب npm مجاني مع تفعيل 2FA) عشان يصير التركيب `dsh plugin --profile desktop add deepseek-harness-arabic-rtl`.
 4. اختياري: أدلة المجتمع لإضافات DeepSeek Harness، مثل موقع dshpluginhub.ai (زر Publish a plugin، ويتحقق من المستودع في package.json) وقوائم awesome الخاصة بإضافات DeepSeek Harness (Pull Request).
 - **تركيب المستخدم على ويندوز:** يقفل التطبيق كلياً من أيقونة شريط المهام، ثم:
-  `dsh plugin --profile desktop add github:khalilme/deepseek-harness-arabic-rtl` ثم يفتح التطبيق.
+  `dsh plugin --profile desktop add github:DevePlus/deepseek-harness-arabic-rtl` ثم يفتح التطبيق.
 
 ## 5) متجر Chrome (ويصلح لـ Brave وOpera)
 - **التسجيل:** حساب Google ← chrome.google.com/webstore/devconsole ← موافقة على اتفاقية المطور ← **رسوم تسجيل مرة وحدة** (تاريخياً 5 دولار؛ المبلغ يظهر في الصفحة). تأكد إن بلدك ضمن الدول المدعومة.
@@ -67,11 +67,11 @@
 - وكمان ارفع نفس الملف على GitHub Releases للي ما عنده npm.
 
 ## 9) Cherry Studio
-ما في متجر رسمي للثيمات يقبل رفع. الأفضل: الملف في مستودع `khalilme/ai-rtl` مع رابط مباشر للـ CSS، ونشره في مجتمع Cherry Studio (GitHub Discussions لمشروع CherryHQ/cherry-studio).
+ما في متجر رسمي للثيمات يقبل رفع. الأفضل: الملف في مستودع `DevePlus/ai-rtl` مع رابط مباشر للـ CSS، ونشره في مجتمع Cherry Studio (GitHub Discussions لمشروع CherryHQ/cherry-studio).
 
 ## 10) السكيل لكل المحررات (Agent Skills)
-السكيل في `skills/arabic-rtl` على مستودع `khalilme/ai-rtl`، وهي بصيغة Agent Skills المفتوحة اللي بيقرأها Claude Code وCursor وWindsurf وCline وRoo Code وKilo Code وContinue وGitHub Copilot وCodex وGemini CLI وAntigravity وTrae وKiro وQwen Code وOpenCode وDeepSeek Harness وغيرهم.
-- **ما بتحتاج متجر ولا حساب:** لأنها على GitHub العام، أي حدا بيركّبها هلأ بأمر `npx skills add khalilme/ai-rtl --skill arabic-rtl`، أو بنسخ المجلد لمجلد السكيلز في محرره (الجدول في README).
+السكيل في `skills/arabic-rtl` على مستودع `DevePlus/ai-rtl`، وهي بصيغة Agent Skills المفتوحة اللي بيقرأها Claude Code وCursor وWindsurf وCline وRoo Code وKilo Code وContinue وGitHub Copilot وCodex وGemini CLI وAntigravity وTrae وKiro وQwen Code وOpenCode وDeepSeek Harness وغيرهم.
+- **ما بتحتاج متجر ولا حساب:** لأنها على GitHub العام، أي حدا بيركّبها هلأ بأمر `npx skills add DevePlus/ai-rtl --skill arabic-rtl`، أو بنسخ المجلد لمجلد السكيلز في محرره (الجدول في README).
 - **Claude Code:** نفس السكيل داخل البلجن (القسم 3)، فبتنضاف لما تقدّم البلجن على دليل Anthropic.
 - **مواقع أدلة السكيلز:** موقع skills.sh بيعرض السكيلز اللي الناس بتركّبها بأداة `skills`، وما لقيت عنده طريقة تسجيل يدوية. وفي قوائم awesome على GitHub لسكيلز الذكاء الاصطناعي بتقبل إضافة بـ Pull Request.
 - **Cherry Studio:** قسم السكيلز فيه بيبحث في سوق السكيلز وبيركّب من مستودعات GitHub، فما في رفع منفصل إله.
